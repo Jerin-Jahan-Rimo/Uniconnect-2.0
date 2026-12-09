@@ -1,0 +1,6 @@
+{
+  "name": "UniConnect 2.0",
+  "description": "UniConnect — Connecting Students, Sharing Skills, Growing Together. Discover skills, exchange services, ask academic questions, and collaborate with university peers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
